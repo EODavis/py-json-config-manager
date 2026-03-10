@@ -1,0 +1,31 @@
+{
+  "required": [
+    "app.name",
+    "database.host",
+    "database.port"
+  ],
+  "types": {
+    "app.port": "int",
+    "app.debug": "bool",
+    "database.port": "int",
+    "database.pool_size": "int"
+  },
+  "constraints": {
+    "app.port": {
+      "min": 1024,
+      "max": 65535
+    },
+    "database.port": {
+      "min": 1,
+      "max": 65535
+    },
+    "logging.level": {
+      "allowed": [
+        "DEBUG",
+        "INFO",
+        "WARNING",
+        "ERROR"
+      ]
+    }
+  }
+}

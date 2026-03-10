@@ -1,0 +1,18 @@
+{
+  "app": {
+    "debug": true,
+    "port": 9000,
+    "environment": "staging"
+  },
+  "database": {
+    "host": "staging-db.internal",
+    "pool_size": 20
+  },
+  "logging": {
+    "level": "DEBUG"
+  },
+  "cache": {
+    "enabled": true,
+    "ttl_seconds": 300
+  }
+}
